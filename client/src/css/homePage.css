@@ -1,0 +1,46 @@
+.div1{
+    height:80px;
+}
+.pic{
+    margin-top:-30%;
+    height: 25%;
+    width: 40%;
+    margin-left:6%;
+}
+.artic{
+font-size: 150%;
+margin-left: 7%;
+margin-top:25%;
+color: rgb(6, 6, 12);
+font-style:initial;
+border-color: aqua;
+}
+.picLogo{
+    margin-top: 1%;
+    height: 25%;
+    width: 20%;
+    margin-left: 3%;
+}
+.picg{
+    margin-top: 3%;
+    height: 2%;
+    width: 2%;
+    margin-left: 85%;
+}
+.picf{
+    margin-top: 3%;
+    height: 2%;
+    width: 2%;
+    margin-left: 0.5%;
+}
+.inbut{
+ margin-top: -4%;
+ margin-left:10%;
+}
+.artic2{
+    margin-top: 1%;
+    margin-left: 74%;
+}
+
+
+

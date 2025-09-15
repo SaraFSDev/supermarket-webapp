@@ -1,0 +1,55 @@
+.basket-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.basket-item {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+ 
+    width: 220px;
+    height: 300px;
+    background-color: #ffffff;
+}
+
+.basket-item img {
+    margin-left: 15px;
+    border-radius: 5px;
+}
+
+.basket-item h3 {
+    margin: 0;
+    font-size: 18px;
+}
+.product-name {
+    font-size: 1.4em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.basket-item p {
+    margin: 5px 0;
+}
+.p{
+    margin-right: 5%;
+}
+
+.delete-button {
+    background-color: #99a0a1;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-button:hover {
+    background-color: #b3babb;
+}
+h3{
+    margin-top:3px;
+    
+}
